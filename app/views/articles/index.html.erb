@@ -1,0 +1,12 @@
+<div class="container mt-4">
+  <div class="col-md-6 mx-auto">
+    <ul class="list-unstyled">
+      <% @articles.each do |article| %>
+      <h2> <%= link_to article.title, article_path(article), class: "text-decoration-none"%> </h2>
+      <p> <%= article.content %></p>
+      <% end %>
+
+    </ul>
+    </div>
+
+</div>

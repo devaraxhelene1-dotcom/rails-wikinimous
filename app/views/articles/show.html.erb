@@ -1,0 +1,15 @@
+<div class="container mt-4">
+  <div class="col-md-6 mx-auto">
+<h1> <%= @article.title %>
+  <%= link_to edit_path(@article) do %>
+  <i class="fa-solid fa-pen"></i>
+  <% end %>
+
+  <%= link_to article_path(@article),
+    data: { turbo_method: :delete, turbo_confirm: "Are you sure?" } do %>
+    <i class="fa-solid fa-trash"></i>
+<% end %>
+</h1>
+<p> <%= @article.content %></p>
+  </div>
+</div>
